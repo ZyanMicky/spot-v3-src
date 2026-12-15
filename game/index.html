@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RISO RIDDLE — Spot 7 Differences</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header id="topbar">
+  <div id="logo">RISO<span>RIDDLE</span></div>
+  <div id="tagline">SPOT 7 DIFFERENCES · 7 POSTER SCENES</div>
+  <div id="diffpick" role="group" aria-label="difficulty">
+    <button data-diff="easy">EASY 5</button><button data-diff="normal" class="on">NORMAL 7</button><button data-diff="hard">HARD 7 · 90s</button>
+  </div>
+</header>
+<section id="hud">
+  <div class="pill big" id="foundPill">FOUND 0/7</div>
+  <div class="pill big warn" id="leftPill">LEFT 7</div>
+  <div class="pill" id="scenePill">SCENE 1/7 VOLCANO LAB</div>
+  <div class="pill" id="timerPill">TIME 0:00</div>
+  <div class="pill" id="scorePill">SCORE 0</div>
+  <div class="pill" id="streakPill">STREAK x0</div>
+  <button id="hintBtn">HINT (3)</button>
+  <button id="zoomBtn">ZOOM LENS: OFF</button>
+  <button id="soundBtn">SOUND ON</button>
+</section>
+<main id="stage">
+  <figure class="panelwrap"><figcaption>◀ ORIGINAL</figcaption><canvas id="leftCv" width="560" height="400"></canvas></figure>
+  <div id="vs">VS</div>
+  <figure class="panelwrap"><figcaption>CHANGED ▶</figcaption><canvas id="rightCv" width="560" height="400"></canvas></figure>
+  <div id="lens" hidden></div>
+  <div id="toast" hidden></div>
+  <div id="winCard" hidden>
+    <h1 id="winTitle">★★★ SCENE CLEAR!</h1>
+    <p id="winStats"></p>
+    <button id="nextBtn">NEXT SCENE ▶</button>
+    <button id="againBtn">REPLAY</button>
+  </div>
+</main>
+<footer id="bottombar">
+  <nav id="sceneList" aria-label="scenes"></nav>
+  <div id="help">CLICK a difference on EITHER panel · H = hint · Z = zoom · Arrows + Enter = keyboard crosshair · wrong click −5s</div>
+</footer>
+<script type="module" src="src/game.js"></script>
+</body></html>
